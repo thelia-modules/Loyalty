@@ -4,7 +4,7 @@
   "type": "thelia-module",
   "require": {
     "thelia/installer": "~1.1",
-    "thelia/creditaccount-module": "^3.0"
+    "thelia/creditaccount-module": "^3.0 || ^4.0"
   },
   "extra": {
     "installer-name": "Loyalty"
